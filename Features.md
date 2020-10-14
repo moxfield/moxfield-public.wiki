@@ -1,21 +1,21 @@
 You can create decks for the following formats:
-* Standard
-* Pioneer
-* Modern
-* Legacy
-* Vintage
-* Commander
-* Brawl
-* Pauper
-* Canadian Highlander
-* Australian Highlander (7pt)
-* Conquest
-* Historic
-* Penny Dreadful
-* Old School
-* Premodern
-* Oathbreaker
-* Duel Commander
+* [Standard](https://magic.wizards.com/en/content/standard-formats-magic-gathering)
+* [Pioneer](https://magic.wizards.com/en/game-info/gameplay/formats/pioneer)
+* [Modern](https://magic.wizards.com/en/game-info/gameplay/formats/modern)
+* [Legacy](https://magic.wizards.com/en/game-info/gameplay/formats/legacy)
+* [Vintage](https://magic.wizards.com/en/game-info/gameplay/formats/vintage)
+* [Commander](https://magic.wizards.com/en/content/commander-format)
+* [Brawl](https://magic.wizards.com/en/game-info/gameplay/formats/brawl)
+* [Pauper](https://magic.wizards.com/en/game-info/gameplay/formats/pauper)
+* [Canadian Highlander](https://canadianhighlander.wordpress.com/)
+* [Australian Highlander](https://7ph.com.au/)
+* [Conquest](https://docs.google.com/document/d/1LOh-zWLvt2CLSsSIsBCEURVNmyKGyznINwvJsXZymy4/edit)
+* [Historic](https://magic.gg/news/what-is-the-historic-format)
+* [Penny Dreadful](https://pennydreadfulmagic.com/)
+* [Old School](https://my.cfbevents.com/reference/oldschool)
+* [Premodern](https://premodernmagic.com/rules#rules)
+* [Oathbreaker](https://oathbreakermtg.org/rules/)
+* [Duel Commander](https://www.duelcommander.com/)
 
 You can create private, public, and unlisted decks.
 
